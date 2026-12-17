@@ -140,7 +140,7 @@ describe("CSV della mappa (INTERNAL_LINKING_MAP.csv)", () => {
     test("il file in docs coincide con la mappa", () => {
         let onDisk = "";
         try {
-            onDisk = readFileSync(csvPath, "utf8");
+            onDisk = readFileSync(csvPath, "utf8").replace(/\r\n/g, "\n");
         } catch {
             throw new Error("INTERNAL_LINKING_MAP.csv mancante: esegui npm run docs:linking-map");
         }

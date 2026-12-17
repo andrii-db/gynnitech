@@ -60,14 +60,14 @@ describe('title e description per il CTR', () => {
 
   describe('fase 5: query vicine alla prima pagina', () => {
     const article = fs.readFileSync(path.join(root, 'blog', 'growth-engineering-osservabilita-ai.mdx'), 'utf8');
-    const body = article.split('---\n').slice(2).join('---\n');
+    const { content: body, data } = matter(article);
 
     it('osservabilità: H2 con la query esatta, tabella di confronto, FAQ e almeno 1000 parole', () => {
       expect(body).toContain('## Strumenti di osservabilità per agenti AI: confronto');
       expect(body).toMatch(/\|\s*Strumento\s*\|[^\n]*\n\|[-|\s]+\|/);
       for (const tool of ['Langfuse', 'LangSmith', 'Arize Phoenix', 'Helicone', 'OpenTelemetry']) expect(body).toContain(`| ${tool} |`);
       expect(body).toContain('## Domande frequenti');
-      const faq = matter(article).data.faqSchema as unknown[];
+      const faq = data.faqSchema as unknown[];
       expect(faq.length).toBeGreaterThanOrEqual(4);
       expect(body.replace(/```[\s\S]*?```/g, '').match(/[\p{L}\p{N}']+/gu)!.length).toBeGreaterThanOrEqual(1000);
     });

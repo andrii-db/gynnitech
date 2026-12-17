@@ -37,7 +37,7 @@ describe('link di prenotazione', () => {
 
   it('nessun link scrive a mano l\'indirizzo del calendario: passa sempre da BOOKING_URL', () => {
     const offenders = allFiles.filter(
-      (file) => !file.endsWith('src/consts.ts') && /tidycal\.com/.test(readFileSync(file, 'utf8')),
+      (file) => file !== join('src', 'consts.ts') && /tidycal\.com/.test(readFileSync(file, 'utf8')),
     );
     expect(offenders).toEqual([]);
   });
