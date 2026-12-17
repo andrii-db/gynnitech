@@ -1,0 +1,56 @@
+/**
+ * Titoli e descrizioni inglesi dei moduli che hanno lezioni tradotte (src/content/corso-en/).
+ * Un modulo senza voce qui non ha pagina /en/course/<modulo>/.
+ */
+export type EnCourseModule = { title: string; description: string; seoTitle: string; seoDescription: string };
+
+export const EN_COURSE_MODULES: Record<string, EnCourseModule> = {
+  'ai-data-workflows': {
+    title: 'AI-assisted data work',
+    description:
+      'Use generative AI and AutoML to speed up analysis, pipelines, features and decision memos without losing control, quality or ownership.',
+    seoTitle: 'AI-assisted data work | GinnyTech course',
+    seoDescription:
+      'GinnyTech module on AI for data work: analytical prompting, assisted EDA, SQL, data quality, data engineering, AutoML, leakage, drift, and ClickHouse with AI.',
+  },
+  'agentic-ai-data-workflows': {
+    title: 'Agentic AI for data work',
+    description:
+      'Design agentic workflows for analytics and data engineering with tools, state, human approvals, guardrails, evals and cost control.',
+    seoTitle: 'Agentic AI for data work | GinnyTech course',
+    seoDescription:
+      'GinnyTech module on agentic AI for data work: tools, memory, handoff, agentic SQL and analysis, multi-agent design, observability, security and cost control.',
+  },
+  'advanced-sql': {
+    title: 'Advanced SQL for analysis',
+    description:
+      'Use SQL as a language of reasoning, not just extraction, with patterns for window functions, cohorts, funnels, sessions, reporting tables and tests.',
+    seoTitle: 'Advanced SQL for analysis | GinnyTech course',
+    seoDescription:
+      'GinnyTech module on advanced SQL for analysis: execution order, joins, window functions, cohorts, funnels, date spines, pivots, anomalies, tests and a case study.',
+  },
+  'analytics-engineering': {
+    title: 'Analytics engineering with dbt',
+    description:
+      'Turn raw data into reliable, reusable and governed models with layering, tests, contracts, materializations, release discipline and activation.',
+    seoTitle: 'Analytics engineering with dbt | GinnyTech course',
+    seoDescription:
+      'GinnyTech module on analytics engineering with dbt: staging, marts, tests, contracts, incremental models, Git workflow, deployment, performance and Reverse ETL.',
+  },
+  'real-time-analytics': {
+    title: 'Real-time analytics with ClickHouse',
+    description:
+      'Turn real-time from a slogan into a robust system with ClickHouse: ingestion, MergeTree, materialized views and dashboards, with preparation for the ClickHouse Certified Developer exam.',
+    seoTitle: 'Real-time analytics with ClickHouse | GinnyTech course',
+    seoDescription:
+      'GinnyTech module on real-time analytics with ClickHouse: streams, MergeTree, ingestion, aggregations, dictionaries, materialized views, CDC, dashboards and alerting.',
+  },
+  'analisi-prodotto': {
+    title: 'Product analytics and growth diagnostics',
+    description:
+      'The product analyst craft in 23 lessons: North Star, tracking, funnels, activation, retention, engagement, monetization, user research, experiments, causal inference, diagnosis and the interview.',
+    seoTitle: 'Product analytics and growth diagnostics | GinnyTech',
+    seoDescription:
+      'GinnyTech course on product analytics: North Star, tracking plan, funnels, activation, retention, engagement, monetization, A/B tests, causal inference and diagnosis.',
+  },
+};
