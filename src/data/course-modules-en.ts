@@ -53,4 +53,36 @@ export const EN_COURSE_MODULES: Record<string, EnCourseModule> = {
     seoDescription:
       'GinnyTech course on product analytics: North Star, tracking plan, funnels, activation, retention, engagement, monetization, A/B tests, causal inference and diagnosis.',
   },
+  'analisi-marketing': {
+    title: 'Marketing analytics and martech',
+    description:
+      'Take marketing from reporting to a serious quantitative discipline with incrementality, unit economics and decision reviews.',
+    seoTitle: 'Marketing analytics and martech | GinnyTech',
+    seoDescription:
+      'GinnyTech module on marketing measurement architecture, attribution, incrementality, MMM, unit economics and executive reviews for modern marketing teams.',
+  },
+  'filosofia-analisi-dati': {
+    title: 'Philosophical foundations of data analysis',
+    description:
+      'From epistemology to causal and critical depth in data work, linking evidence, models, risk and responsibility.',
+    seoTitle: 'Philosophical foundations of data analysis | GinnyTech',
+    seoDescription:
+      'Evidence, explanation, counterfactuals, misspecification, measurement theory, Goodhart, ethics and the critical reading of experiments and dashboards.',
+  },
+  'marketing-data-science': {
+    title: 'Marketing data science and predictive models',
+    description:
+      'Introduces business-useful models, distinguishing prediction, causation, scenario planning and model risk.',
+    seoTitle: 'Marketing data science and predictive models | GinnyTech',
+    seoDescription:
+      'Forecasting, uplift, churn propensity, bandits, Bayesian updating and model evaluation for more mature marketing decisions.',
+  },
+  'direzioni-analitica': {
+    title: 'Analytics directions: roles and career',
+    description:
+      'Connects the technical modules to real roles, economic responsibilities and professional specialization choices.',
+    seoTitle: 'Analytics directions: roles and career | GinnyTech',
+    seoDescription:
+      'Analytics roles, function operating models, KPI trees, budgeting, executive storytelling and skill ladders for modern analytics.',
+  },
 };
